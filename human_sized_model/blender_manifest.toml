@@ -1,0 +1,11 @@
+schema_version = "1.0.0"
+
+id = "human_sized_model"
+version = "1.1.0"
+name = "Human Sized Model"
+tagline = "Adds a Human model to the Mesh menu"
+maintainer = "Thomas Röggla"
+type = "add-on"
+tags = ["Mesh", "Add Mesh"]
+blender_version_min = "5.0.0"
+license = ["BSD 2-Clause"]
